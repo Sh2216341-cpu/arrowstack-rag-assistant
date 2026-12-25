@@ -1,0 +1,9 @@
+# Lightweight dependencies for Render Free Tier (512 MB RAM)
+# Uses Google Gemini Embedding API (gemini-embedding-001) with zero-RAM NumPy fallback.
+# No PyTorch / transformers required!
+gradio>=6.0.0
+pypdf>=4.2.0
+numpy>=1.26.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+httpx>=0.27.0

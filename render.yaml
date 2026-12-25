@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: arrowstack-rag-assistant
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.11"
+      - key: LLM_BACKEND
+        value: gemini
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_EMBEDDING_MODEL
+        value: gemini-embedding-001
+      - key: VECTOR_STORE_BACKEND
+        value: sqlite
+      - key: MIN_SIMILARITY
+        value: "0.35"
+      - key: GEMINI_API_KEY
+        sync: false
